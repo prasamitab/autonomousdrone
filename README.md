@@ -1,6 +1,6 @@
 # Autonomous Drone Takeoff and Landing on a Moving Platform
 
-Final Year Project — Department of Computer Science & Engineering | 2025–26
+Project — Department of Computer Science & Engineering | 2025–26
 
 ---
 
